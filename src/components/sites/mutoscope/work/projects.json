@@ -130,5 +130,121 @@
     "cover": "/sites/henry/covers/market-agent-v2.webp",
     "download": "",
     "documentInfo": "交互原型 · 新窗口打开"
+  },
+  {
+    "slug": "goose-party",
+    "title": "Goose Party",
+    "essence": "长鹅开趴了！· 2027 长鹅续集创意策划",
+    "client": "鹅创营 · 长鹅续集",
+    "industry": "Creative campaign",
+    "services": "创意策划 · 分镜 · 线下体验",
+    "year": "2026",
+    "timeline": "创意策划",
+    "location": "中山大学",
+    "about": "如果长鹅有一年没有长高，还能怎么过节？这一次，排队拍合照的长鹅像多米诺骨牌一样接连倒下。大家索性趴在一起，拍出一张不分长短的全家福。",
+    "did": "从评论区对长鹅身高的期待出发，把“趴”和 Party 的谐音写进四幕故事。分镜里，长鹅试遍各种增高办法，最后发现趴下来也能玩得尽兴。线下方案把片尾的全家福搬到草坪，让观众也能入镜。",
+    "source": "/sites/henry/originals/goose-party.html",
+    "sourceLabel": "查看完整分镜",
+    "screens": [
+      "/sites/henry/gallery/goose-party-1.webp",
+      "/sites/henry/gallery/goose-party-2.webp"
+    ],
+    "cover": "/sites/henry/covers/goose-party.webp",
+    "download": "",
+    "documentInfo": "10 页策划案 · 支持打印"
+  },
+  {
+    "slug": "five-more",
+    "title": "Five More Minutes",
+    "essence": "再睡五分钟 · 被窝保卫战",
+    "client": "鹅创营 · 解压小游戏",
+    "industry": "Browser game",
+    "services": "游戏设计 · 角色 · 交互",
+    "year": "2026",
+    "timeline": "游戏创作",
+    "location": "中山大学",
+    "about": "早上 7:50，离起床还有十分钟。闹钟、未读消息和刺眼的晨光轮番来袭，你能靠一只枕头守住被窝吗？",
+    "did": "把早晨赖床时的各种干扰做成五关小游戏。枕头负责冲在前面，棉被能反弹消息红点，耳塞专门对付群聊。玩家要看准时机派出寝具，给自己多争取几分钟睡眠。",
+    "source": "/sites/henry/originals/five-more.html",
+    "sourceLabel": "开始游戏",
+    "screens": [
+      "/sites/henry/gallery/five-more-1.webp",
+      "/sites/henry/gallery/five-more-2.webp"
+    ],
+    "cover": "/sites/henry/covers/five-more.webp",
+    "download": "",
+    "documentInfo": "5 个关卡 · 手机建议横屏试玩"
+  },
+  {
+    "slug": "bong",
+    "title": "BONG!",
+    "essence": "喂，醒一下！· 零咖啡因气泡饮料概念",
+    "client": "BONG! · 饮料概念提案",
+    "industry": "Product concept",
+    "services": "消费者洞察 · 产品定位 · 包装",
+    "year": "2026",
+    "timeline": "产品策划",
+    "location": "中山大学",
+    "about": "下午想喝点什么打起精神，又担心咖啡影响晚上的睡眠。BONG! 从这个两难出发，用冰、辣、酸三种口感，探索零咖啡因饮料的另一种可能。",
+    "did": "把青柠薄荷、血橙生姜和青梅油柑分别做成「极冰」「劲辣」「爆酸」三款包装。提案从饮用场景推导产品定位，再提出在校园和办公区试饮，了解消费者对口味和价格的接受度。",
+    "source": "#pages",
+    "sourceLabel": "逐页阅读提案",
+    "screens": [
+      "/sites/henry/gallery/bong-1.webp",
+      "/sites/henry/gallery/bong-2.webp",
+      "/sites/henry/gallery/bong-3.webp",
+      "/sites/henry/gallery/bong-4.webp",
+      "/sites/henry/gallery/bong-5.webp",
+      "/sites/henry/gallery/bong-6.webp"
+    ],
+    "captions": [
+      "现象洞察 · 困了，你会喝什么？",
+      "核心痛点 · 想提神，却不想摄入咖啡因",
+      "需求缺口 · 还有哪些选择？",
+      "市场机会 · 新的人群与时段",
+      "产品方案 · BONG! 三种口味",
+      "商业价值 · 从试饮到复购"
+    ],
+    "cover": "/sites/henry/covers/bong.webp",
+    "download": "/sites/henry/originals/bong.pptx",
+    "documentInfo": "6 页产品提案 · 支持下载"
+  },
+  {
+    "slug": "trend-weekly",
+    "title": "Trend Weekly",
+    "essence": "鹅创营 · 趋势周报选集",
+    "client": "鹅创营 · 趋势周报",
+    "industry": "Editorial research",
+    "services": "舆情分析 · 产品体验 · 案例研究",
+    "year": "2026",
+    "timeline": "选题与撰稿",
+    "location": "中山大学",
+    "about": "一句川渝方言为什么成了年轻人的生活主张？一张电影海报少了一个倒影，观众又会怎么猜？八篇周报从社交平台上的小细节出发，追踪话题怎样引起共鸣。",
+    "did": "按三个栏目整理选题。「舆情小雷达」梳理时间线和讨论分歧，「产品透视镜」把使用场景写成短视频脚本，「案例百宝箱」拆解品牌如何接住网友的创意。内容为个人练习，涉及的事件与数据以原始信源为准。",
+    "source": "#pages",
+    "sourceLabel": "浏览周报",
+    "screens": [
+      "/sites/henry/gallery/weekly-1.webp",
+      "/sites/henry/gallery/weekly-2.webp",
+      "/sites/henry/gallery/weekly-3.webp",
+      "/sites/henry/gallery/weekly-4.webp",
+      "/sites/henry/gallery/weekly-5.webp",
+      "/sites/henry/gallery/weekly-6.webp",
+      "/sites/henry/gallery/weekly-7.webp",
+      "/sites/henry/gallery/weekly-8.webp"
+    ],
+    "captions": [
+      "舆情小雷达 · “大耍起时代”",
+      "舆情小雷达 · 创始人 IP 与品牌信任",
+      "舆情小雷达 · 当我的脸不再属于我",
+      "产品透视镜 · Marvis 网页视频收藏",
+      "产品透视镜 · 微信输入法 AI 录音笔",
+      "产品透视镜 · 腾讯地图 AI 出行指南",
+      "案例百宝箱 · 芒果 TV 的“厉娜体”",
+      "案例百宝箱 · 《熊出没》的无倒影海报"
+    ],
+    "cover": "/sites/henry/covers/trend-weekly.webp",
+    "download": "",
+    "documentInfo": "3 个栏目 · 8 篇图文"
   }
 ]

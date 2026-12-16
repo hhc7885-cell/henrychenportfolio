@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { publicAsset } from "@/lib/public-asset";
 import projects from "./work/projects.json";
+import { PageReader } from "./PageReader";
 
 export function ProjectOverview({
   project,
@@ -29,7 +30,7 @@ export function ProjectOverview({
               <a
                 className="casePrimary"
                 href={source}
-                target="_blank"
+                target={source.startsWith("#") ? undefined : "_blank"}
                 rel="noreferrer"
               >
                 {project.sourceLabel}
@@ -51,6 +52,9 @@ export function ProjectOverview({
             loading="eager"
           />
         </div>
+        {project.captions && (
+          <PageReader screens={project.screens} captions={project.captions} />
+        )}
         <section className="caseDetails">
           <h2>我的工作</h2>
           <p>{project.did}</p>

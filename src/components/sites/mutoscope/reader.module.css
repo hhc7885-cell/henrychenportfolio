@@ -1,0 +1,66 @@
+.reader {
+  scroll-margin-top: 110px;
+  margin: 64px auto 0;
+  border-top: 1px solid var(--line);
+}
+.controls, .nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.controls {
+  padding: 16px 0;
+}
+.controls select {
+  min-width: 0;
+  max-width: 100%;
+  padding: 12px 8px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.nav {
+  font: 13px var(--mono);
+  white-space: nowrap;
+}
+.nav button {
+  font: 22px/1 Arial, sans-serif;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--light);
+  border-radius: 50%;
+}
+.nav button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.controls a {
+  padding: 10px 0;
+  white-space: nowrap;
+}
+.sheet {
+  display: block;
+  cursor: zoom-in;
+}
+.sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: max(360px, calc(100svh - 206px));
+  object-fit: contain;
+}
+@media (max-width: 809px) {
+  .reader {
+    margin-top: 36px;
+    scroll-margin-top: 82px;
+  }
+  .controls {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .controls select {
+    width: 100%;
+  }
+}
