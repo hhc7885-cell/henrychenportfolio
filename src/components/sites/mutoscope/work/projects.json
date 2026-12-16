@@ -149,7 +149,7 @@
       "/sites/henry/gallery/goose-party-1.webp",
       "/sites/henry/gallery/goose-party-2.webp"
     ],
-    "cover": "/sites/henry/covers/goose-party.webp",
+    "cover": "/sites/henry/covers/goose-party-v2.webp",
     "download": "",
     "documentInfo": "10 页策划案 · 支持打印"
   },
@@ -171,7 +171,7 @@
       "/sites/henry/gallery/five-more-1.webp",
       "/sites/henry/gallery/five-more-2.webp"
     ],
-    "cover": "/sites/henry/covers/five-more.webp",
+    "cover": "/sites/henry/covers/five-more-v2.webp",
     "download": "",
     "documentInfo": "5 个关卡 · 手机建议横屏试玩"
   },
@@ -205,8 +205,9 @@
       "产品方案 · BONG! 三种口味",
       "商业价值 · 从试饮到复购"
     ],
-    "cover": "/sites/henry/covers/bong.webp",
+    "cover": "/sites/henry/covers/bong-v2.webp",
     "download": "/sites/henry/originals/bong.pptx",
+    "packaging": "/sites/henry/originals/bong-packaging.png",
     "documentInfo": "6 页产品提案 · 支持下载"
   },
   {
@@ -243,7 +244,7 @@
       "案例百宝箱 · 芒果 TV 的“厉娜体”",
       "案例百宝箱 · 《熊出没》的无倒影海报"
     ],
-    "cover": "/sites/henry/covers/trend-weekly.webp",
+    "cover": "/sites/henry/covers/trend-weekly-v2.webp",
     "download": "",
     "documentInfo": "3 个栏目 · 8 篇图文"
   }

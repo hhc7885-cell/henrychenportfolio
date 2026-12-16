@@ -35,6 +35,15 @@ export function ProjectOverview({
               >
                 {project.sourceLabel}
               </a>
+              {project.packaging && (
+                <a
+                  href={publicAsset(project.packaging)}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  查看包装原图
+                </a>
+              )}
               {project.download && (
                 <a href={publicAsset(project.download)} download>
                   下载 PPTX 原文件
